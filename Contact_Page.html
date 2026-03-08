@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - GlobeTrek Travels</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    nav {
+      background: #008080;
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 14px 20px;
+      margin: 0 5px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: powderblue;
+      color: white;
+      border-radius: 5px;
+    }
+
+    .contact-section {
+      max-width: 700px;
+      margin: 100px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+    .contact-section h2 {
+      text-align: center;
+      color: #008080;
+      margin-bottom: 20px;
+      font-size: 28px;
+    }
+    .contact-section p {
+      text-align: center;
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    label {
+      font-weight: bold;
+      margin: 10px 0 5px;
+    }
+    input, textarea {
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+    textarea {
+      resize: none;
+      height: 120px;
+    }
+    button {
+      background: #008080;
+      color: white;
+      padding: 12px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ff7043;
+    }
+
+    .info {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 16px;
+    }
+    .info p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="About_Page.html">Home</a>
+    <a href="Tour_About_Page.html">About</a>
+    <a href="Tours_Page.html">Tours</a>
+    <a href="Destination_Page.html">Destinations</a>
+    <a href="Gallary.html">Gallery</a>
+    <a href="Contact.html">Contact</a>
+  </nav>
+
+  <div class="contact-section">
+    <h2>Contact Us</h2>
+    <p>Have questions or want to book your trip? Fill out the form below and we’ll get back to you soon.</p>
+
+    <form>
+      <label for="name">Your Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="message">Your Message</label>
+      <textarea id="message" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="info">
+      <p>📍 Address: 123 GlobeTrek Street, Mumbai, India</p>
+      <p>📞 Phone: +91 98765 43210</p>
+      <p>📧 Email: info@globetrek.com</p>
+    </div>
+  </div>
+
+</body>
+</html>

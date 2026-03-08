@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Tourist Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    nav {
+      background: #008080; 
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 14px 20px;
+      margin: 0 5px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background:powderblue; 
+      color: white;
+      border-radius: 5px;
+    }
+
+    .hero {
+      margin-top: 60px;
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center/cover;
+      height: 350px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 40px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    }
+
+    .about-section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      text-align: center;
+    }
+    .about-section h2 {
+      color: #008080;
+      margin-bottom: 20px;
+      font-size: 32px;
+    }
+    .about-section p {
+      font-size: 18px;
+      color: #444;
+      margin-bottom: 20px;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      margin: 10px;
+      border-radius: 12px;
+      width: 280px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+      transition: 0.3s;
+      border-top: 5px solid #ff7043; 
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+    }
+    .card h3 {
+      color: #008080;
+      margin-bottom: 10px;
+    }
+
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#">Home</a>
+    <a href="">About</a>
+    <a href="Tours_Page.html">Tours</a>
+    <a href="#">Destinations</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h2 align="center">Enjoy your dream vacation</h2>
+  </div>
+
+  <div class="about-section">
+    <h2>Discover the World with Us</h2>
+    <p>
+      At <b>GlobeTrek Travels</b>, we believe traveling is more than sightseeing –  
+      it's about creating memories, experiencing cultures, and finding adventures.  
+    </p>
+    <p>
+      From exotic beaches to historic landmarks, our goal is to craft journeys that inspire you.  
+      Let us take you on trips you’ll cherish forever. 🌍✨
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>🌍 Global Tours</h3>
+        <p>Explore the most stunning destinations worldwide with carefully designed itineraries.</p>
+      </div>
+      <div class="card">
+        <h3>🏔 Adventure</h3>
+        <p>Hike mountains, dive into oceans, or explore jungles – thrill awaits at every corner.</p>
+      </div>
+      <div class="card">
+        <h3>🏖 Relaxation</h3>
+        <p>Escape into calm beaches, luxury spas, and peaceful resorts for ultimate relaxation.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
